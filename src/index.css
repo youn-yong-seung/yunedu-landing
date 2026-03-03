@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #0d1117;
+  font-family: 'Pretendard', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f5f5f5; }
+::-webkit-scrollbar-thumb { background: #00505133; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #00505166; }
+
+::selection { background: #00505120; color: #005051; }
+
+@layer utilities {
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #CC9965, #e0ae7a, #CC9965);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-teal {
+    background: linear-gradient(135deg, #005051, #007273, #005051);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .card-light {
+    background: #ffffff;
+    border: 1px solid #e8eef0;
+    border-radius: 1rem;
+  }
+  .section-alt {
+    background-color: #f5f9f9;
+  }
+}
